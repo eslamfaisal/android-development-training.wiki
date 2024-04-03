@@ -44,5 +44,7 @@ In this trining we in live session on Google Meet and will be recorded, and stud
 * [Training Introduction](https://www.youtube.com/watch?v=3xe6NTtepQE)
 * [Session 1 "Project Brainstorming")[https://www.youtube.com/watch?v=x50VHwkdKuY&t=3926s&ab_channel=BlueThunder%3B]
 
-
+**Training Sessions** 
+[Youtube](https://www.youtube.com/watch?v=3xe6NTtepQE&list=PLlwTHaBkFK0juUHhqtNd7fJ7PkMV67WIF&ab_channel=BlueThunder%3B)
+[Drive](https://drive.google.com/drive/folders/1PIzVvcm9fKbHHWvDBF__UYHtTbEkMZ_S?usp=drive_link)
 
